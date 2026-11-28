@@ -1,7 +1,8 @@
 # Nykaa-Business-Analysis-Dashboard
 Built a Power BI dashboard analyzing 2.18M sales and 2,000 new Nykaa customers to diagnose a 30.15% repeat rate (vs. 40% target), showing 40% welcome offers hurt retention (15% vs. 46% no offer) while skincare and haircare drove ~47% repeat orders vs. 15.78% for makeup.
 
-Problem Statement: New Customers are not coming back
+Problem Statement: New Customers are not coming back.
+
 Hypothesis:
 1.	Influencers create huge hype ->One time buyers 
 2.	40% of welcome offers attracts only deal hunters not loyal customers 

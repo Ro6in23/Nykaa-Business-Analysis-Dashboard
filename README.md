@@ -18,6 +18,7 @@ Scope: 2000 new customers , first order 1st jun to 31st Aug 2026, orders till 31
 Stakeholder : Growth manager and CMO
 
 Solution:
+
 Not supported : Influencer customers came back at 31% approx. ,Google Ads is the weakest at 21% and 2 in 3 customers joined on the 40% offer.
 
 Supported : 
